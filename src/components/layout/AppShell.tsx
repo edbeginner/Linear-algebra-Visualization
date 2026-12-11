@@ -30,7 +30,7 @@ export const CURRICULUM_UNITS: UnitDefinition[] = [
     number: '02',
     titleZh: '矩陣與線性變換',
     titleEn: 'Matrices as Linear Transformations',
-    available: false,
+    available: true,
   },
   {
     id: '03-determinant',

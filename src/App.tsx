@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react';
 import { AppShell } from '@/components/layout/AppShell';
 import { VectorsSpanModule } from '@/modules/01-vectors-span/VectorsSpanModule';
+import { LinearTransformsModule } from '@/modules/02-linear-transforms/LinearTransformsModule';
 
 export function App() {
-  const [activeUnitId, setActiveUnitId] = useState<string>('01-vectors-span');
+  const [activeUnitId, setActiveUnitId] = useState<string>('02-linear-transforms');
   const [themeMode, setThemeMode] = useState<'dark' | 'light'>('dark');
 
   useEffect(() => {
@@ -28,6 +29,9 @@ export function App() {
     >
       {activeUnitId === '01-vectors-span' && (
         <VectorsSpanModule themeMode={themeMode} />
+      )}
+      {activeUnitId === '02-linear-transforms' && (
+        <LinearTransformsModule themeMode={themeMode} />
       )}
     </AppShell>
   );
